@@ -104,6 +104,22 @@ Syncaura is licensed under the MIT License. For more details, refer to the [LICE
 
 Syncaura was created by **Khalil Ben Hamoud** and the development team at ESPRIT. Special thanks to all contributors for their dedication and creativity.
 
+## My Contributions (Mohamed Erguez — Part of the Development Team at ESPRIT)
+
+- Designed and implemented the **User Management** module:
+  - User registration, login, and profile management
+  - Role-based access control (Admin, Manager, User)
+  - Permissions management for secure operations
+- Developed **Authentication & Security** features:
+  - Secure password hashing and storage
+  - Session management and token-based authentication
+- Implemented **Access Control** across the platform:
+  - Restricted actions based on user roles
+  - Ensured only authorized users can edit or view resources
+- Collaborated on **UI for User Management**:
+  - User dashboards, account settings, and admin panels
+
+
 ---
 
 ## **FAQ**
