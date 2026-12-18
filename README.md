@@ -1,3 +1,4 @@
+<!-- PORTFOLIO { "title": "Syncaura", "summary": "Real-time team collaboration platform with shared workspaces, chat, voice and video calls. I built the user management, authentication and role-based access control modules.", "image": "https://github.com/user-attachments/assets/95e702d3-3d7c-4552-89d6-38aafa350e33", "tags": ["Real-Time", "Collaboration", "Authentication", "RBAC", "Node.js", "Team Project", "ESPRIT"], "role": "User Management, Authentication & Access Control", "team": true, "demo": null, "featured": true, "status": "completed" } -->
 ![syncaura poster final](https://github.com/user-attachments/assets/95e702d3-3d7c-4552-89d6-38aafa350e33)# **Syncaura**
 
 
